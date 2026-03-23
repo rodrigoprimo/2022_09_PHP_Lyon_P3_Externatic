@@ -175,7 +175,7 @@ Externatic is a [school](https://www.wildcodeschool.com/) project created by :
 * [Symfony](https://github.com/symfony/symfony)
 * [Bootstrap](https://getbootstrap.com/)
 * [GrumPHP](https://github.com/phpro/grumphp)
-* [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
+* [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer)
 * [PHPStan](https://github.com/phpstan/phpstan)
 * [PHPMD](http://phpmd.org)
 * [ESLint](https://eslint.org/)
